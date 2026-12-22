@@ -10,6 +10,12 @@
   3. `03_queries.sql` — كل الـ queries و update و delete وأوامر الـ constraints
 - **رسمة الـ ERD:** `sql/ERD_Library.png`
 
+## SQL Server أونلاين
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/amfcy/library-database?quickstart=1)
+
+الزرار ده بيفتح VS Code في المتصفح، ومعاه SQL Server حقيقي، وقاعدة Library_DB بتتعمل والداتا بتتدخل لوحدها. التفاصيل في ملف SERVER.md.
+
 ## الجداول
 | الجدول | الأعمدة |
 |---|---|

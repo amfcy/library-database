@@ -1,0 +1,31 @@
+{
+  "name": "Library_DB - SQL Server",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "app",
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+  "forwardPorts": [1433],
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "customizations": {
+    "codespaces": {
+      "openFiles": ["sql/03_queries.sql", "SERVER.md"]
+    },
+    "vscode": {
+      "extensions": ["ms-mssql.mssql"],
+      "settings": {
+        "mssql.connections": [
+          {
+            "profileName": "Library_DB",
+            "server": "localhost,1433",
+            "database": "Library_DB",
+            "authenticationType": "SqlLogin",
+            "user": "sa",
+            "password": "Library@2026",
+            "savePassword": true,
+            "encrypt": "Optional",
+            "trustServerCertificate": true
+          }
+        ]
+      }
+    }
+  }
+}
